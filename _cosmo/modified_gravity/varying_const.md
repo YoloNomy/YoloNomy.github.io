@@ -19,7 +19,7 @@ Inspired by the discussion of [Uzan (2025)](https://link.springer.com/article/10
 - **cannot be explained/measured**: The theory in which the constant appear cannot explain or derive their value anyhow. These values can only be measured. As such, the constant set clearly a theoretical limit of the theory. 
 - **a theory**: The number of fundamental constants depends on a given theory. As theories evolve, they can redefine the status and number of constants. One can hope that this number reduces with time, a signature that the theory has more and more explanatory power. Indeed, unificatory frameworks such as string theory might only need one fundamental (dimensional) constant (depending on who you ask), the string tension $T_S$. All the other constants of the standard model becoming byproducts of geometry or of field vacuum expectation values — and a constant which is secretly a field is free to vary.
 
-Our standard model of particle physics together with general relativity requires 19 fundamental constants, listed in the table below. Ultimately, this number is expected to be even larger as the standard model does not account for observed phenomena such as the mass of neutrinos or dark matter. 
+Our standard model of particle physics together with general relativity requires 3 dimensional and 19 dimensioneless fundamental constants, listed in the table below. Ultimately, this number is expected to be even larger as the standard model does not account for observed phenomena such as the mass of neutrinos or dark matter. 
 
 ![image](../pictures/constants_table.png){: width="80%"} 
 

@@ -9,7 +9,7 @@ parent: cosmo
 Now, we saw in the previous classes that GR is an extremely successful theory both:
 
 - *from an observational point of view*: EEP and SEP are validated at extremely high precisions in very wide different physical conditions and different systems. This concerns very different conditions and space-time scales in the Universe: laboratory, solar system, astrophysics, cosmology and very different field conditions: weak, strong, dynamical and even extreme. Only the quantum regime realm remains largely unexplored.
-- *from a theoretical point of view*: Most physicist would surely agree that GR is for sure a  beautiful theory, which unifies some of the deepest concepts of physics as gravity, space and time in a single geometric framework. Can we dream of more? Furthermore, we saw that GR admits a field theoretic reading, and that it can have multiple geometrical faces. Even more powerfully: **Weinberg-Deser theorem** and its geometric counterpart, the **Lovelock theorem** (discussed in the [next class](./Lovelock_thm.md)) are powerful **no-go theorems** that tell us that GR is **hard to avoid** and it always appears as the required theory when one try to build a field or geometric theory of gravity with minimal assumptions.
+- *from a theoretical point of view*: Most physicist would surely agree that GR is for sure a  beautiful theory, which unifies some of the deepest concepts of physics as gravity, space and time in a single geometric framework. Furthermore, we saw that GR admits a field theoretic reading, and that it can have multiple geometrical faces. Even more powerfully: **Weinberg-Deser theorem** and its geometric counterpart, the **Lovelock theorem** (discussed in the [next class](./Lovelock_thm.md)) are powerful **no-go theorems** that tell us that GR is **hard to avoid** and it always appears as the required theory when one try to build a field or geometric theory of gravity with minimal assumptions.
 
 So why would we even want to go beyond GR?
 
@@ -43,8 +43,8 @@ A second, more recent, empirical motivation comes from observational *tensions* 
 
 **The $H_0$ tension.** $H_0 \equiv \dot a/a \vert_{t_0}$ is the present expansion rate. It is measured in two very different ways:
 
-- *Late-time, direct (the distance ladder)*: calibrate Cepheids geometrically, use them to calibrate Type Ia supernovae, read off the local expansion rate. SH0ES obtains $H_0 = 73.04 \pm 1.04\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ [Riess (2022)](https://arxiv.org/abs/2112.04510).
-- *Early-time, indirect (the CMB)*: fit the acoustic peaks of the CMB assuming $\Lambda$CDM, which fixes the **sound horizon at last scattering** $r_s \simeq 147$ Mpc — the comoving distance a sound wave travels in the photon–baryon plasma before recombination — and then infer $H_0$. Planck obtains $H_0 = 67.27 \pm 0.60\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ [Planck 2018](https://arxiv.org/abs/1807.06209).
+- *Late-time, direct (the distance ladder)*: calibrate Cepheids geometrically, use them to calibrate Type Ia supernovae, read off the local expansion rate. SH0ES obtains $H_0 = 73.04 \pm 1.04\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ [(Riess (2022)](https://arxiv.org/abs/2112.04510)).
+- *Early-time, indirect (the CMB)*: fit the acoustic peaks of the CMB assuming $\Lambda$CDM, which fixes the **sound horizon at last scattering** $r_s \simeq 147$ Mpc — the comoving distance a sound wave travels in the photon–baryon plasma before recombination — and then infer $H_0$. Planck obtains $H_0 = 67.27 \pm 0.60\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$ ([Planck 2018](https://arxiv.org/abs/1807.06209)).
 
 The discrepancy sits around $5\sigma$, and reaches higher significance for some dataset combinations [Cai and Wang (2026)](https://arxiv.org/abs/2606.20434).
 

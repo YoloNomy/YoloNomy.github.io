@@ -200,7 +200,8 @@ $$\frac{1}{2}\dot r^2 - \frac{GM}{r} = -\frac{1}{2}K c^2x^2 \quad\Longrightarrow
 
 which is the first Friedmann equation, with the spatial curvature emerging as a mere integration constant (the shell's total energy). Measurements of $H(z)$ alone — supernovae, BAO — therefore test the *content* of the Friedmann equation, not the theory of gravity behind it.
 
-You may however have noticed that the Newtonian second Friedmann equation is incomplete: the $3p/c^2$ term is missing. It is entirely negligible for matter, but not for relativistic species. Hence there is one crucial thing that cannot be reproduced in Newtonian gravity: **the gravitational effect of light**. The early phase of radiation domination, for instance, has no Newtonian explanation. To properly test the nature of gravity itself, we must go beyond the background: to **perturbations**, and above all to **light**.
+You may however have noticed that the Newtonian second Friedmann equation is incomplete: the $3p/c^2$ term is missing. It is entirely negligible for matter, but not for relativistic species. Hence there is one crucial thing that cannot be reproduced in Newtonian gravity: **the gravitational effect of light**. The early phase of radiation domination, for instance, has no Newtonian explanation. However, the background cosmology is a very weak probe of the nature of gravity itself, because it probes only the total energy/pressure content of the Universe and any deviation to the expected behavior of the friedmann equations can be interpreted as additional energy content in the Universe (perhaps one from unknown physics), without being able to tell whether or not the laws of gravity themselves are modified.
+In order to truely probe modified gravity, we must go beyond the background: to **perturbations**, and above all to the behavior of **light**.
 
 ### Let's finally talk about $\Lambda$
 
