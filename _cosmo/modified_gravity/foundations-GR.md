@@ -745,7 +745,7 @@ The Strong equivalence principle (SEP) states that the same metric appears in bo
 
 $$\boxed{g^{*}= g}$$
 
-and that no other dynamical field but appears in $S_{\rm g}$. This is immediately satisfied within GR as by axiom S2, $M$ is equipped with a single and only metric $g$. While this is vividly debated, it might be that GR is the only theory of gravitation satisfying the SEP (with Nordström theory discussed in [a later class](./GR_fieldtheory.md)). Exploring various theories which violate SEP is an interesting exercise, which we will explore in the next lectures.
+and that no other dynamical field but $g$ appears in $S_{\rm g}$. This is immediately satisfied within GR as by axiom S2, $M$ is equipped with a single and only metric $g$. While this is vividly debated, it might be that GR is the only theory of gravitation satisfying the SEP (with Nordström theory discussed in [a later class](./GR_fieldtheory.md)). Exploring various theories which violate SEP is an interesting exercise, which we will explore in the next lectures.
 
 A noticeable consequence of the SEP is that Newton's constant $G$ must be the same everywhere in space and time. We will come back to this point in a later lecture.
 
